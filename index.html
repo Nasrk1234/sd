@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SolidWorks Flashlight Project</title>
+    <style>
+        /* Base Reset & Variables */
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1e1e1e;
+            --text-main: #e0e0e0;
+            --accent-color: #ff9f1c; /* Bright flashlight beam color */
+            --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: var(--font-family);
+            line-height: 1.6;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Hero Section */
+        header {
+            text-align: center;
+            padding: 80px 20px;
+            background: linear-gradient(rgba(18, 18, 18, 0.8), #121212), 
+                        url('https://placeholder.com') center/cover no-repeat;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            color: #fff;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: var(--accent-color);
+            font-weight: bold;
+        }
+
+        /* Grid Layout for Content */
+        .section {
+            margin-bottom: 60px;
+            padding-top: 20px;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: #fff;
+            border-left: 5px solid var(--accent-color);
+            padding-left: 10px;
+        }
+
+        .grid-half {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+            align-items: center;
+        }
+
+        @media (min-width: 768px) {
+            .grid-half {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        /* Visuals & Images */
+        .img-box {
+            background-color: var(--card-bg);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+        }
+
+        .img-box img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Specifications List */
+        .specs-list {
+            list-style: none;
+            background-color: var(--card-bg);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+        }
+
+        .specs-list li {
+            padding: 12px 0;
+            border-bottom: 1px solid #333;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .specs-list li:last-child {
+            border-bottom: none;
+        }
+
+        .spec-label {
+            font-weight: bold;
+            color: var(--accent-color);
+        }
+
+        /* Gallery Grid */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 60px;
+            border-top: 1px solid #333;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <h1>SolidWorks Flashlight</h1>
+            <p class="subtitle">An Exercise in Industrial Design & Precision Engineering</p>
+        </div>
+    </header>
+
+    <div class="container">
+
+        <!-- Project Overview -->
+        <section class="section">
+            <div class="grid-half">
+                <div>
+                    <h2>The Concept</h2>
+                    <p>This project is a high-performance, everyday carry (EDC) flashlight engineered entirely in SolidWorks. The design focuses on ergonomic grip textures, optimized heat dissipation fins near the LED assembly, and a robust, threaded multi-part assembly.</p>
+                    <br>
+                    <p>I utilized advanced features in SolidWorks such as swept bosses for custom threads, circular patterns for the knurling grip, and precise interference detection to ensure all mechanical components fit flawlessly.</p>
+                </div>
+                <div class="img-box">
+                    <!-- Replace this with your hero render image -->
+                    <img src="https://placeholder.com" alt="Main Flashlight Render">
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Specifications -->
+        <section class="section">
+            <h2>Engineering Specs</h2>
+            <div class="grid-half">
+                <div class="img-box">
+                    <!-- Replace this with a screenshot of your SolidWorks assembly tree or exploded view -->
+                    <img src="https://placeholder.com" alt="Exploded View">
+                </div>
+                <div>
+                    <ul class="specs-list">
+                        <li><span class="spec-label">Software Used:</span> SolidWorks 2024</li>
+                        <li><span class="spec-label">Total Parts:</span> 7 Unique Components</li>
+                        <li><span class="spec-label">Materials Simulated:</span> 6061-T6 Aluminum</li>
+                        <li><span class="spec-label">Key Features:</span> Threaded caps, knurled grip, O-ring grooves</li>
+                        <li><span class="spec-label">Design Focus:</span> Ergonomics and Thermal Management</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="section">
+            <h2>Project Gallery</h2>
+            <div class="gallery-grid">
+                <div class="img-box">
+                    <img src="https://placeholder.com" alt="Render Angle 1">
+                </div>
+                <div class="img-box">
+                    <img src="https://placeholder.com" alt="Render Angle 2">
+                </div>
+                <div class="img-box">
+                    <img src="https://placeholder.com" alt="Render Angle 3">
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026. Designed and Modeled in SolidWorks by Me.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
